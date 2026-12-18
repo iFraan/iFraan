@@ -31,18 +31,18 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="45" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                     <rect class="day" x="75" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </svg>
@@ -51,7 +51,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M1 2.5A2.5 2.5 0 013.5 0h8.75a.75.75 0 01.75.75v3.5a.75.75 0 01-1.5 0V1.5h-8a1 1 0 00-1 1v6.708A2.492 2.492 0 013.5 9h3.25a.75.75 0 010 1.5H3.5a1 1 0 100 2h5.75a.75.75 0 010 1.5H3.5A2.5 2.5 0 011 11.5v-9zm13.23 7.79a.75.75 0 001.06-1.06l-2.505-2.505a.75.75 0 00-1.06 0L9.22 9.229a.75.75 0 001.06 1.061l1.225-1.224v6.184a.75.75 0 001.5 0V9.066l1.224 1.224z"/>
                             </svg>
-                            Contributed to 44 repositories
+                            Contributed to 45 repositories
                         </div>
                     </section>
                 </div>
@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            10802 Commits
+                            10807 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -81,7 +81,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                             </svg>
-                            532 Pull requests opened
+                            535 Pull requests opened
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -145,7 +145,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
                             </svg>
-                            111 Repositories
+                            112 Repositories
                         </h2>
                         <div class="row">
                             <section>
@@ -177,7 +177,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/>
                                     </svg>
-                                    3.32m added, 389k removed
+                                    3.31m added, 380k removed
                                 </div>
                             </section>
                             <section>
@@ -203,7 +203,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M1.679 7.932c.412-.621 1.242-1.75 2.366-2.717C5.175 4.242 6.527 3.5 8 3.5c1.473 0 2.824.742 3.955 1.715 1.124.967 1.954 2.096 2.366 2.717a.119.119 0 010 .136c-.412.621-1.242 1.75-2.366 2.717C10.825 11.758 9.473 12.5 8 12.5c-1.473 0-2.824-.742-3.955-1.715C2.92 9.818 2.09 8.69 1.679 8.068a.119.119 0 010-.136zM8 2c-1.981 0-3.67.992-4.933 2.078C1.797 5.169.88 6.423.43 7.1a1.619 1.619 0 000 1.798c.45.678 1.367 1.932 2.637 3.024C4.329 13.008 6.019 14 8 14c1.981 0 3.67-.992 4.933-2.078 1.27-1.091 2.187-2.345 2.637-3.023a1.619 1.619 0 000-1.798c-.45-.678-1.367-1.932-2.637-3.023C11.671 2.992 9.981 2 8 2zm0 8a2 2 0 100-4 2 2 0 000 4z"/>
                                     </svg>
-                                    66 Watchers
+                                    65 Watchers
                                 </div>
                             </section>
                         </div>
@@ -360,8 +360,8 @@
                                 <text fill="currentColor" x="-9" dy="0.32em">−150k</text>
                             </g>
                         </g>
-                        <path d="M39,140.5L42.98,140.5L50.941,140.5L54.921,140.5L58.901,140.5L62.881,140.5L70.842,140.5L74.822,140.5L78.802,140.5L82.782,140.5L86.762,140.5L90.743,140.5L94.723,140.5L98.703,140.5L102.683,140.5L106.663,140.5L110.644,140.5L114.624,140.5L118.604,140.5L122.584,140.5L126.564,140.5L130.545,140.5L134.525,140.5L138.505,140.5L142.485,140.5L146.465,140.5L150.446,140.5L154.426,140.5L158.406,140.5L162.386,140.5L166.366,140.5L170.347,140.5L174.327,140.5L178.307,140.5L182.287,140.5L186.267,140.5L190.248,140.5L194.228,140.5L198.208,140.5L202.188,140.5L206.168,140.5L210.149,140.5L214.129,140.5L218.109,140.5L222.089,140.5L226.069,140.5L230.05,140.5L234.03,140.5L238.01,140.5L241.99,140.5L245.97,140.5L249.95,140.5L253.931,140.5L261.891,140.5L265.871,140.5L269.851,140.5L273.832,140.5L281.792,140.5L285.772,140.5L293.733,140.5L297.713,140.5L301.693,140.5L305.673,140.5L313.634,140.5L317.614,140.5L321.594,140.5L325.574,140.5L329.554,140.5L333.535,140.5L337.515,140.5L341.495,140.5L345.475,140.5L349.455,140.5L353.436,140.5L357.416,140.5L361.396,140.5L365.376,140.5L369.356,140.5L373.337,140.5L377.317,140.5L381.297,140.5L385.277,140.5L389.257,140.5L393.238,140.5L397.218,140.5L401.198,140.5L405.178,140.5L409.158,140.5L413.139,140.5L417.119,140.5L421.099,140.5L425.079,140.5L429.059,140.5L433.04,140.5L437.02,140.5L441,140.5L441,133.376L437.02,111.003L433.04,131.04L429.059,122.615L425.079,114.713L421.099,86.353L417.119,115.787L413.139,66.911L409.158,103.407L405.178,135.106L401.198,115.2L397.218,87.171L393.238,106.245L389.257,135.103L385.277,66.842L381.297,135.537L377.317,133.092L373.337,137.582L369.356,138.444L365.376,137.683L361.396,136.019L357.416,130.287L353.436,127.916L349.455,134.512L345.475,135.147L341.495,140.442L337.515,140.326L333.535,137.683L329.554,121.282L325.574,140.379L321.594,121.406L317.614,131.853L313.634,108.891L305.673,140.496L301.693,140.42L297.713,137.301L293.733,28.996L285.772,140.165L281.792,140.485L273.832,47.87L269.851,140.021L265.871,60.728L261.891,140.265L253.931,139.764L249.95,5L245.97,136.859L241.99,131.963L238.01,130.728L234.03,130.164L230.05,140.001L226.069,139.332L222.089,129.238L218.109,140.449L214.129,140.094L210.149,140.193L206.168,138.025L202.188,140.293L198.208,138.03L194.228,136.247L190.248,139.96L186.267,123.38L182.287,99.26L178.307,138.807L174.327,135.668L170.347,138.505L166.366,138.723L162.386,135.682L158.406,139.025L154.426,139.54L150.446,124.477L146.465,128.948L142.485,133.422L138.505,136.885L134.525,137.773L130.545,140.319L126.564,139.477L122.584,138.216L118.604,140.124L114.624,140.46L110.644,140.254L106.663,139.116L102.683,139.95L98.703,139.831L94.723,140.498L90.743,140.307L86.762,134.869L82.782,137.388L78.802,140.371L74.822,139.618L70.842,130.583L62.881,137.858L58.901,133.164L54.921,140.181L50.941,138.142L42.98,132.377L39,131.743Z" fill="rgb(63, 185, 80)"/>
-                        <path d="M39,140.5L42.98,140.5L50.941,140.5L54.921,140.5L58.901,140.5L62.881,140.5L70.842,140.5L74.822,140.5L78.802,140.5L82.782,140.5L86.762,140.5L90.743,140.5L94.723,140.5L98.703,140.5L102.683,140.5L106.663,140.5L110.644,140.5L114.624,140.5L118.604,140.5L122.584,140.5L126.564,140.5L130.545,140.5L134.525,140.5L138.505,140.5L142.485,140.5L146.465,140.5L150.446,140.5L154.426,140.5L158.406,140.5L162.386,140.5L166.366,140.5L170.347,140.5L174.327,140.5L178.307,140.5L182.287,140.5L186.267,140.5L190.248,140.5L194.228,140.5L198.208,140.5L202.188,140.5L206.168,140.5L210.149,140.5L214.129,140.5L218.109,140.5L222.089,140.5L226.069,140.5L230.05,140.5L234.03,140.5L238.01,140.5L241.99,140.5L245.97,140.5L249.95,140.5L253.931,140.5L261.891,140.5L265.871,140.5L269.851,140.5L273.832,140.5L281.792,140.5L285.772,140.5L293.733,140.5L297.713,140.5L301.693,140.5L305.673,140.5L313.634,140.5L317.614,140.5L321.594,140.5L325.574,140.5L329.554,140.5L333.535,140.5L337.515,140.5L341.495,140.5L345.475,140.5L349.455,140.5L353.436,140.5L357.416,140.5L361.396,140.5L365.376,140.5L369.356,140.5L373.337,140.5L377.317,140.5L381.297,140.5L385.277,140.5L389.257,140.5L393.238,140.5L397.218,140.5L401.198,140.5L405.178,140.5L409.158,140.5L413.139,140.5L417.119,140.5L421.099,140.5L425.079,140.5L429.059,140.5L433.04,140.5L437.02,140.5L441,140.5L441,141.815L437.02,200.265L433.04,141.042L429.059,143.669L425.079,148.735L421.099,151.935L417.119,141.739L413.139,142.598L409.158,142.978L405.178,141.394L401.198,142.946L397.218,146.971L393.238,152.856L389.257,140.874L385.277,143.111L381.297,142.544L377.317,141.192L373.337,141.742L369.356,140.743L365.376,141.555L361.396,141.162L357.416,142.469L353.436,141.612L349.455,140.977L345.475,142.911L341.495,140.511L337.515,140.522L333.535,140.688L329.554,140.59L325.574,140.549L321.594,140.707L317.614,144.735L313.634,143.442L305.673,140.502L301.693,140.501L297.713,140.57L293.733,140.905L285.772,140.563L281.792,140.504L273.832,140.583L269.851,140.54L265.871,141.066L261.891,140.579L253.931,141.189L249.95,144.35L245.97,141.551L241.99,141.48L238.01,142.937L234.03,140.607L230.05,140.74L226.069,140.627L222.089,141.221L218.109,140.554L214.129,140.557L210.149,140.538L206.168,142.768L202.188,140.619L198.208,141.564L194.228,140.66L190.248,140.798L186.267,142.794L182.287,140.971L178.307,141.42L174.327,141.721L170.347,141.257L166.366,140.779L162.386,141.444L158.406,140.921L154.426,142.872L150.446,148.967L146.465,149.371L142.485,142.982L138.505,143.168L134.525,141.046L130.545,140.552L126.564,141.125L122.584,141.6L118.604,140.698L114.624,140.515L110.644,140.506L106.663,140.765L102.683,140.687L98.703,140.827L94.723,140.501L90.743,140.549L86.762,140.646L82.782,143.304L78.802,140.563L74.822,141.012L70.842,141.762L62.881,142.68L58.901,141.52L54.921,140.609L50.941,141.511L42.98,141.522L39,141.409Z" fill="rgb(218, 54, 51)"/>
+                        <path d="M39,140.5L42.98,140.5L50.941,140.5L54.921,140.5L58.901,140.5L62.881,140.5L70.842,140.5L74.822,140.5L78.802,140.5L82.782,140.5L86.762,140.5L90.743,140.5L94.723,140.5L98.703,140.5L102.683,140.5L106.663,140.5L110.644,140.5L114.624,140.5L118.604,140.5L122.584,140.5L126.564,140.5L130.545,140.5L134.525,140.5L138.505,140.5L142.485,140.5L146.465,140.5L150.446,140.5L154.426,140.5L158.406,140.5L162.386,140.5L166.366,140.5L170.347,140.5L174.327,140.5L178.307,140.5L182.287,140.5L186.267,140.5L190.248,140.5L194.228,140.5L198.208,140.5L202.188,140.5L206.168,140.5L210.149,140.5L214.129,140.5L218.109,140.5L222.089,140.5L226.069,140.5L230.05,140.5L234.03,140.5L238.01,140.5L241.99,140.5L245.97,140.5L249.95,140.5L253.931,140.5L261.891,140.5L265.871,140.5L269.851,140.5L273.832,140.5L281.792,140.5L285.772,140.5L293.733,140.5L297.713,140.5L301.693,140.5L305.673,140.5L313.634,140.5L317.614,140.5L321.594,140.5L325.574,140.5L329.554,140.5L333.535,140.5L337.515,140.5L341.495,140.5L345.475,140.5L349.455,140.5L353.436,140.5L357.416,140.5L361.396,140.5L365.376,140.5L369.356,140.5L373.337,140.5L377.317,140.5L381.297,140.5L385.277,140.5L389.257,140.5L393.238,140.5L397.218,140.5L401.198,140.5L405.178,140.5L409.158,140.5L413.139,140.5L417.119,140.5L421.099,140.5L425.079,140.5L429.059,140.5L433.04,140.5L437.02,140.5L441,140.5L441,130.245L437.02,111.003L433.04,131.04L429.059,122.615L425.079,114.713L421.099,86.353L417.119,115.787L413.139,66.911L409.158,103.407L405.178,135.106L401.198,115.2L397.218,87.171L393.238,106.279L389.257,135.103L385.277,66.842L381.297,135.537L377.317,133.092L373.337,137.582L369.356,138.444L365.376,137.683L361.396,136.019L357.416,130.287L353.436,127.916L349.455,134.512L345.475,135.147L341.495,140.442L337.515,140.326L333.535,137.683L329.554,121.282L325.574,140.379L321.594,121.406L317.614,131.853L313.634,108.905L305.673,140.496L301.693,140.42L297.713,137.301L293.733,28.996L285.772,140.165L281.792,140.485L273.832,47.87L269.851,140.021L265.871,60.728L261.891,140.265L253.931,139.764L249.95,5L245.97,136.859L241.99,131.963L238.01,130.728L234.03,130.164L230.05,140.009L226.069,139.332L222.089,129.238L218.109,140.449L214.129,140.094L210.149,140.193L206.168,138.025L202.188,140.293L198.208,138.03L194.228,136.247L190.248,139.96L186.267,123.38L182.287,99.26L178.307,138.807L174.327,135.668L170.347,138.505L166.366,138.723L162.386,135.682L158.406,139.025L154.426,139.54L150.446,124.477L146.465,128.948L142.485,133.425L138.505,136.885L134.525,137.773L130.545,140.319L126.564,139.477L122.584,138.216L118.604,140.124L114.624,140.46L110.644,140.254L106.663,139.116L102.683,139.95L98.703,139.835L94.723,140.498L90.743,140.307L86.762,134.869L82.782,137.388L78.802,140.371L74.822,139.618L70.842,130.583L62.881,137.858L58.901,133.164L54.921,140.181L50.941,138.142L42.98,132.377L39,131.819Z" fill="rgb(63, 185, 80)"/>
+                        <path d="M39,140.5L42.98,140.5L50.941,140.5L54.921,140.5L58.901,140.5L62.881,140.5L70.842,140.5L74.822,140.5L78.802,140.5L82.782,140.5L86.762,140.5L90.743,140.5L94.723,140.5L98.703,140.5L102.683,140.5L106.663,140.5L110.644,140.5L114.624,140.5L118.604,140.5L122.584,140.5L126.564,140.5L130.545,140.5L134.525,140.5L138.505,140.5L142.485,140.5L146.465,140.5L150.446,140.5L154.426,140.5L158.406,140.5L162.386,140.5L166.366,140.5L170.347,140.5L174.327,140.5L178.307,140.5L182.287,140.5L186.267,140.5L190.248,140.5L194.228,140.5L198.208,140.5L202.188,140.5L206.168,140.5L210.149,140.5L214.129,140.5L218.109,140.5L222.089,140.5L226.069,140.5L230.05,140.5L234.03,140.5L238.01,140.5L241.99,140.5L245.97,140.5L249.95,140.5L253.931,140.5L261.891,140.5L265.871,140.5L269.851,140.5L273.832,140.5L281.792,140.5L285.772,140.5L293.733,140.5L297.713,140.5L301.693,140.5L305.673,140.5L313.634,140.5L317.614,140.5L321.594,140.5L325.574,140.5L329.554,140.5L333.535,140.5L337.515,140.5L341.495,140.5L345.475,140.5L349.455,140.5L353.436,140.5L357.416,140.5L361.396,140.5L365.376,140.5L369.356,140.5L373.337,140.5L377.317,140.5L381.297,140.5L385.277,140.5L389.257,140.5L393.238,140.5L397.218,140.5L401.198,140.5L405.178,140.5L409.158,140.5L413.139,140.5L417.119,140.5L421.099,140.5L425.079,140.5L429.059,140.5L433.04,140.5L437.02,140.5L441,140.5L441,141.929L437.02,200.265L433.04,141.042L429.059,143.669L425.079,148.735L421.099,151.935L417.119,141.739L413.139,142.598L409.158,142.978L405.178,141.394L401.198,142.946L397.218,146.971L393.238,152.845L389.257,140.874L385.277,143.111L381.297,142.544L377.317,141.192L373.337,141.742L369.356,140.743L365.376,141.555L361.396,141.162L357.416,142.469L353.436,141.612L349.455,140.977L345.475,142.911L341.495,140.511L337.515,140.522L333.535,140.688L329.554,140.59L325.574,140.549L321.594,140.707L317.614,144.735L313.634,143.429L305.673,140.502L301.693,140.501L297.713,140.57L293.733,140.905L285.772,140.563L281.792,140.504L273.832,140.583L269.851,140.54L265.871,141.066L261.891,140.579L253.931,141.189L249.95,144.35L245.97,141.551L241.99,141.48L238.01,142.937L234.03,140.607L230.05,140.732L226.069,140.627L222.089,141.221L218.109,140.554L214.129,140.557L210.149,140.538L206.168,142.768L202.188,140.619L198.208,141.564L194.228,140.66L190.248,140.798L186.267,142.794L182.287,140.971L178.307,141.42L174.327,141.721L170.347,141.257L166.366,140.779L162.386,141.444L158.406,140.921L154.426,142.872L150.446,148.967L146.465,149.371L142.485,142.978L138.505,143.168L134.525,141.046L130.545,140.552L126.564,141.125L122.584,141.6L118.604,140.698L114.624,140.515L110.644,140.506L106.663,140.765L102.683,140.687L98.703,140.822L94.723,140.501L90.743,140.549L86.762,140.646L82.782,143.304L78.802,140.563L74.822,141.012L70.842,141.762L62.881,142.68L58.901,141.52L54.921,140.609L50.941,141.511L42.98,141.522L39,141.329Z" fill="rgb(218, 54, 51)"/>
                     </svg>
                 </div>
             </section>
@@ -380,14 +380,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="185.14710175239045" height="8" fill="#403a40"/>
-                    <rect mask="url(#languages-bar)" x="185.14710175239045" y="0" width="92.41674376690109" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="277.56384551929153" y="0" width="71.32603474009494" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="348.8898802593865" y="0" width="39.1917285357412" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="388.0816087951277" y="0" width="25.01600044508643" height="8" fill="#355570"/>
-                    <rect mask="url(#languages-bar)" x="413.0976092402141" y="0" width="14.702097744551983" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="427.7997069847661" y="0" width="12.966020261048687" height="8" fill="#e38c00"/>
-                    <rect mask="url(#languages-bar)" x="440.7657272458148" y="0" width="19.23427275418522" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="183.8829767661936" height="8" fill="#403a40"/>
+                    <rect mask="url(#languages-bar)" x="183.8829767661936" y="0" width="92.65676158533955" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="276.5397383515332" y="0" width="71.50725421920676" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="348.0469925707399" y="0" width="39.29130374213839" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="387.33829631287836" y="0" width="25.079559096378887" height="8" fill="#355570"/>
+                    <rect mask="url(#languages-bar)" x="412.4178554092572" y="0" width="15.245364260924651" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="427.6632196701819" y="0" width="12.998963287342278" height="8" fill="#e38c00"/>
+                    <rect mask="url(#languages-bar)" x="440.6621829575242" y="0" width="19.337817042475876" height="8" fill="#ededed"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -452,12 +452,12 @@
                         <path fill-rule="evenodd" d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 01-1.484.211c-.04-.282-.163-.547-.37-.847a8.695 8.695 0 00-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.75.75 0 01-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75zM6 15.25a.75.75 0 01.75-.75h2.5a.75.75 0 010 1.5h-2.5a.75.75 0 01-.75-.75zM5.75 12a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5z"/>
                     </svg>
                     Recent coding habits
-                    <small class="h-details">(computed from last 92 commits)</small>
+                    <small class="h-details">(computed from last 78 commits)</small>
                 </h2>
                 <div class="row">
                     <ul class="facts">
-                        <li>Mostly pushes code around 02:00</li>
-                        <li>Mostly active on Thursday</li>
+                        <li>Mostly pushes code around 01:00</li>
+                        <li>Mostly active on Tuesday</li>
                     </ul>
                 </div>
             </section>
@@ -467,27 +467,27 @@
                     <div class="chart-bars">
                         <div class="entry">
                             <span class="value">2</span>
-                            <div class="bar" style="height: 4.3478260869565215px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 11.11111111111111px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             00
                         </div>
                         <div class="entry">
                             <span class="value">9</span>
-                            <div class="bar" style="height: 19.565217391304348px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <div class="bar" style="height: 50px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                             01
                         </div>
                         <div class="entry">
-                            <span class="value">23</span>
-                            <div class="bar" style="height: 50px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
+                            <span class="value">8</span>
+                            <div class="bar" style="height: 44.44444444444444px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                             02
                         </div>
                         <div class="entry">
-                            <span class="value">8</span>
-                            <div class="bar" style="height: 17.391304347826086px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <span class="value">5</span>
+                            <div class="bar" style="height: 27.77777777777778px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             03
                         </div>
                         <div class="entry">
                             <span class="value">3</span>
-                            <div class="bar" style="height: 6.521739130434782px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 16.666666666666664px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                             04
                         </div>
                         <div class="entry">
@@ -507,7 +507,7 @@
                         </div>
                         <div class="entry">
                             <span class="value">1</span>
-                            <div class="bar" style="height: 2.1739130434782608px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 5.555555555555555px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             08
                         </div>
                         <div class="entry">
@@ -521,13 +521,13 @@
                             10
                         </div>
                         <div class="entry">
-                            <span class="value">5</span>
-                            <div class="bar" style="height: 10.869565217391305px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <span class="value">6</span>
+                            <div class="bar" style="height: 33.33333333333333px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             11
                         </div>
                         <div class="entry">
                             <span class="value">3</span>
-                            <div class="bar" style="height: 6.521739130434782px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 16.666666666666664px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                             12
                         </div>
                         <div class="entry">
@@ -541,48 +541,48 @@
                             14
                         </div>
                         <div class="entry">
-                            <span class="value">1</span>
-                            <div class="bar" style="height: 2.1739130434782608px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <span class="value">2</span>
+                            <div class="bar" style="height: 11.11111111111111px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             15
                         </div>
                         <div class="entry">
-                            <span class="value">3</span>
-                            <div class="bar" style="height: 6.521739130434782px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <span class="value">5</span>
+                            <div class="bar" style="height: 27.77777777777778px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             16
                         </div>
                         <div class="entry">
                             <span class="value">9</span>
-                            <div class="bar" style="height: 19.565217391304348px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <div class="bar" style="height: 50px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                             17
                         </div>
                         <div class="entry">
                             <span class="value">6</span>
-                            <div class="bar" style="height: 13.043478260869565px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <div class="bar" style="height: 33.33333333333333px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             18
                         </div>
                         <div class="entry">
                             <span class="value">1</span>
-                            <div class="bar" style="height: 2.1739130434782608px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 5.555555555555555px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             19
                         </div>
                         <div class="entry">
                             <span class="value">3</span>
-                            <div class="bar" style="height: 6.521739130434782px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 16.666666666666664px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                             20
                         </div>
                         <div class="entry">
                             <span class="value">2</span>
-                            <div class="bar" style="height: 4.3478260869565215px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 11.11111111111111px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                             21
                         </div>
                         <div class="entry">
                             <span class="value">8</span>
-                            <div class="bar" style="height: 17.391304347826086px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                            <div class="bar" style="height: 44.44444444444444px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                             22
                         </div>
                         <div class="entry">
                             <span class="value">5</span>
-                            <div class="bar" style="height: 10.869565217391305px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                            <div class="bar" style="height: 27.77777777777778px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
                             23
                         </div>
                     </div>
@@ -593,37 +593,37 @@
                         <div class="chart-bars">
                             <div class="entry">
                                 <span class="value">8</span>
-                                <div class="bar" style="height: 20px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                                <div class="bar" style="height: 18.181818181818183px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                                 Sun
                             </div>
                             <div class="entry">
                                 <span class="value">11</span>
-                                <div class="bar" style="height: 27.500000000000004px; background-color: var(--color-calendar-graph-day-L3-bg)"></div>
+                                <div class="bar" style="height: 25px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                                 Mon
                             </div>
                             <div class="entry">
-                                <span class="value">19</span>
-                                <div class="bar" style="height: 47.5px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
+                                <span class="value">22</span>
+                                <div class="bar" style="height: 50px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                                 Tue
                             </div>
                             <div class="entry">
                                 <span class="value">7</span>
-                                <div class="bar" style="height: 17.5px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                                <div class="bar" style="height: 15.909090909090908px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                                 Wed
                             </div>
                             <div class="entry">
-                                <span class="value">20</span>
-                                <div class="bar" style="height: 50px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
+                                <span class="value">3</span>
+                                <div class="bar" style="height: 6.8181818181818175px; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
                                 Thu
                             </div>
                             <div class="entry">
                                 <span class="value">18</span>
-                                <div class="bar" style="height: 45px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
+                                <div class="bar" style="height: 40.909090909090914px; background-color: var(--color-calendar-graph-day-L4-bg)"></div>
                                 Fri
                             </div>
                             <div class="entry">
                                 <span class="value">9</span>
-                                <div class="bar" style="height: 22.5px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                                <div class="bar" style="height: 20.454545454545457px; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
                                 Sat
                             </div>
                         </div>
@@ -651,7 +651,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.788 2.788 0 01-1.436-.874A3.21 3.21 0 003 10c0 2.53 2.164 4.5 4.998 4.5zM9.533.753C9.496.34 9.16.009 8.77.146 7.035.75 4.34 3.187 5.997 6.5c.344.689.285 1.218.003 1.5-.419.419-1.54.487-2.04-.832-.173-.454-.659-.762-1.035-.454C2.036 7.44 1.5 8.702 1.5 10c0 3.512 2.998 6 6.498 6s6.5-2.5 6.5-6c0-2.137-1.128-3.26-2.312-4.438-1.19-1.184-2.436-2.425-2.653-4.81z"/>
                             </svg>
-                            Current streak 4 days
+                            Current streak 5 days
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -2635,10 +2635,15 @@
                                 <path fill="#216e39" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,5.5625 0,4.5625 z"/>
                                 <path fill="#216e39" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,4.5625 1.7,5.5625 z"/>
                             </g>
-                            <g transform="translate(-5.1, 7.3125)">
-                                <path fill="#40c463" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#40c463" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.6875 0,2.6875 z"/>
-                                <path fill="#40c463" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.6875 1.7,3.6875 z"/>
+                            <g transform="translate(-5.1, 7.03125)">
+                                <path fill="#30a14e" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#30a14e" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,3.96875 0,2.96875 z"/>
+                                <path fill="#30a14e" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,2.96875 1.7,3.96875 z"/>
+                            </g>
+                            <g transform="translate(-6.8, 9.4375)">
+                                <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.5625 0,1.5625 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.5625 1.7,2.5625 z"/>
                             </g>
                         </g>
                     </g>
@@ -2773,7 +2778,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="152.52 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="153.45 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -2801,7 +2806,7 @@
                                     <span class="prefix">Super</span>
                                     contributor
                                 </div>
-                                <div class="text">Opened 992 pull requests</div>
+                                <div class="text">Opened 995 pull requests</div>
                             </div>
                         </div>
                         <div class="achievement a largeable-width-half">
@@ -2814,7 +2819,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="63.8672142368241 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="63.95208761122519 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g xmlns="http://www.w3.org/2000/svg" transform="translate(5 4)" fill="none" fill-rule="evenodd">
@@ -2850,7 +2855,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="61.38 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="61.690000000000005 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -2872,7 +2877,7 @@
                                     <span class="prefix">Super</span>
                                     deployer
                                 </div>
-                                <div class="text">Repositories have been deployed 698 times</div>
+                                <div class="text">Repositories have been deployed 699 times</div>
                             </div>
                         </div>
                         <div class="achievement a largeable-width-half">
@@ -2981,7 +2986,7 @@
                                 <div class="title">
                                     <span class="prefix">Great</span>
                                     developer
-                                    <span class="gh">ranked 2.48m out of 265m users</span>
+                                    <span class="gh">ranked 2.48m out of 264m users</span>
                                 </div>
                                 <div class="text">Published 31 public repositories</div>
                             </div>
@@ -3136,7 +3141,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 17 Dec 2026, 01:46:47 (timezone America/Argentina/Buenos_Aires) with gh-metrics/metrics@3.35.0-beta</span>
+                <span>Last updated 18 Dec 2026, 01:04:19 (timezone America/Argentina/Buenos_Aires) with gh-metrics/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
